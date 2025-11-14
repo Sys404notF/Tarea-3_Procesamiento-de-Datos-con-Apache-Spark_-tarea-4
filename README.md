@@ -1,4 +1,4 @@
-# Tarea-3_Procesamiento-de-Datos-con-Apache-Spark_-tarea-4
+
 La solución propuesta para la Tarea 3 se centra en el diseño e implementación de un sistema de procesamiento de datos distribuido, articulando tecnologías como Hadoop, Apache Spark y Kafka, en cumplimiento del resultado de aprendizaje orientado al manejo de grandes volúmenes de información. Para ello, se trabajó con el conjunto de datos “Tasa Representativa del Mercado Histórico” disponible en datos.gov.co, el cual contiene registros oficiales de la TRM en pesos colombianos (COP), estructurados en columnas como VALOR, UNIDAD, VIGENCIADESDE y VIGENCIAHASTA. La implementación se dividió en dos componentes principales, siguiendo las directrices del Anexo 3 (Instructivo Spark Streaming y Kafka) para la configuración de la máquina virtual y los servicios asociados:
 
 Procesamiento en modo batch: Incluye la carga, limpieza, transformación y análisis exploratorio del dataset histórico mediante DataFrames en Spark, con persistencia en formato Parquet.
